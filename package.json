@@ -1,5 +1,5 @@
 {
-  "name": "mcp-intercom",
+  "name": "@iflow-mcp/mcp-intercom",
   "version": "1.0.0",
   "description": "MCP server for Intercom chat integration",
   "type": "module",

@@ -14,19 +14,7 @@ const server = new Server(
   },
   {
     capabilities: {
-      tools: {
-        "search-conversations": {
-          description:
-            "Search Intercom conversations with filters for created_at, updated_at, source type, state, open, and read status",
-          inputSchema: SearchConversationsSchema,
-          outputSchema: z.any(),
-        },
-        "list-conversations-from-last-week": {
-          description: "Fetch all conversations from the last week (last 7 days)",
-          inputSchema: z.object({}),
-          outputSchema: z.any(),
-        },
-      },
+      tools: {},
     },
   }
 );
